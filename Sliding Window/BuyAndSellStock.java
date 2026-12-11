@@ -1,0 +1,17 @@
+public class BuyAndSellStock{
+    public int maxProfit(int[] prices) {
+        int i = 0;
+        int j = 1;
+        int maxProfit = 0;
+        while(j<prices.length){
+            if(prices[i]<prices[j]){
+                maxProfit = Math.max(maxProfit, prices[j]-prices[i]);
+            }
+            else i = j;
+            
+            j++;
+            
+        }
+        return maxProfit;
+    }
+}
