@@ -5,8 +5,8 @@ public class BinarySearch{
 
         while(i<=j){
             int mid = i + (j-i) / 2;
-            if(nums[mid] > target) end = mid-1;
-            else if(nums[mid] < target) st = mid-1;
+            if(nums[mid] > target) j = mid-1;
+            else if(nums[mid] < target) i = mid+1;
             else return mid;
         }
         return -1;
